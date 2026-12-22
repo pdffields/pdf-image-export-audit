@@ -1,0 +1,26 @@
+{
+  "name": "pdf-image-export-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to inspect PDF page dimensions, embedded image XObjects, color spaces (RGB/CMYK/Gray), and compression filters before exporting PDF pages to JPG or PNG.",
+  "main": "index.js",
+  "bin": {
+    "pdf-image-export-audit": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test index.test.js"
+  },
+  "keywords": [
+    "pdf-to-jpg",
+    "pdf-to-png",
+    "pdf-images",
+    "cmyk",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "PDFFields",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/pdf-to-jpg",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
